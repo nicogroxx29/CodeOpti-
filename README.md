@@ -17,14 +17,10 @@ OptiMenu es una utilidad ligera de optimización para Windows desarrollada en **
 ## 🛠️ Tecnologías utilizadas
 
 - C#
-- .NET Framework / .NET (según versión del proyecto)
-- Windows API (si aplica)
+- .NET Framework / .NET 
 
 ---
 
 ## 📸 Vista previa
 
-*(Agrega aquí imágenes de tu programa)*
-
-```md
-![OptiMenu](C:\Users\Administrator\Music\optimenu)
+<img width="1891" height="807" alt="imagen" src="https://github.com/user-attachments/assets/f9664912-8d3c-4b19-aad9-796765e559c8" />
